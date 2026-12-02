@@ -326,8 +326,8 @@
       background: #101014;
       border-top: 1px solid var(--border);
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
       font-size: 0.78rem;
     }
 
@@ -340,7 +340,7 @@
 
     .clapper-meta div strong {
       color: var(--text);
-      font-size: 0.86rem;
+      font-size: 0.88rem;
     }
 
     /* Infinite Filmstrip Marquee */
@@ -579,7 +579,7 @@
     .card-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
@@ -835,9 +835,8 @@
         <div class="visual-card">
           <div class="clapper-top"></div>
           <div class="portrait-wrap">
-            <!-- Upload foto profil kamu ke folder assets/profile.jpg di repo GitHub -->
             <img
-              src="assets/profile.jpg"
+              src="asset/profile.png"
               alt="M. Nurman Wardi"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
@@ -849,8 +848,7 @@
             </div>
           </div>
           <div class="clapper-meta mono">
-            <div><span>ALMA MATER</span><strong>IKJ (2016)</strong></div>
-            <div><span>STUDIO BASE</span><strong>VISINEMA</strong></div>
+            <div><span>ALMA MATER</span><strong>IKJ (2012)</strong></div>
             <div><span>CREDITS</span><strong>15 TITLES</strong></div>
           </div>
         </div>
@@ -892,13 +890,13 @@
         <div class="dossier-grid">
           <div class="dossier-card">
             <p>
-              Nurman menyelesaikan studi <strong>Script Writing di Institut Kesenian Jakarta (IKJ)</strong> pada tahun 2016 dan mulai mengasah naluri penyutradaraan serta struktur cerita sejak membuat film-film tugas kuliah.
+              Nurman menempuh pendidikan <strong>Script Writing di Institut Kesenian Jakarta (IKJ)</strong> angkatan 2012 dan mulai mengasah naluri penyutradaraan serta struktur cerita sejak membuat film-film tugas kuliah.
             </p>
             <p>
               Karier profesionalnya berawal di lapangan sebagai <em>script continuity</em> untuk beberapa film layar lebar selama sekitar 2 tahun—pengalaman teknis yang membentuk ketelitiannya terhadap ritme adegan dan kontinuitas emosi.
             </p>
             <p>
-              Sejak 2018 bergabung dengan <strong>Visinema Pictures</strong> sebagai penulis skenario dan <em>story developer</em>, mengerjakan beragam spektrum cerita: mulai dari debut film animasi <em>Nussa</em>, film aksi <em>Ben &amp; Jody</em>, thriller <em>Autopsy: Dead Body Can Talk</em> (2026), hingga proyek mendatang <em>Kapal Terbang</em> (2027).
+              Sejak 2018 aktif berkarya sebagai penulis skenario dan <em>story developer</em>, mengerjakan beragam spektrum cerita: mulai dari film animasi <em>Nussa</em>, film aksi <em>Ben &amp; Jody</em>, thriller <em>Autopsy: Dead Body Can Talk</em> (2026), hingga proyek mendatang <em>Kapal Terbang</em> (2027).
             </p>
           </div>
           <div class="dossier-card mono">
@@ -908,15 +906,15 @@
             </div>
             <div class="timeline-item">
               <span>2018 — SEKARANG</span>
-              <strong>Scriptwriter &amp; Story Developer — Visinema Pictures &amp; OTT Originals</strong>
+              <strong>Scriptwriter &amp; Story Developer — Film Layar Lebar, Animasi &amp; OTT Originals</strong>
             </div>
             <div class="timeline-item">
               <span>2016 — 2018</span>
               <strong>Script Continuity — Feature Films (~2 Tahun)</strong>
             </div>
             <div class="timeline-item">
-              <span>2016</span>
-              <strong>Sarjana Seni (S1 Film &amp; TV / Script Writing) — IKJ</strong>
+              <span>2012</span>
+              <strong>Script Writing — Institut Kesenian Jakarta (IKJ)</strong>
             </div>
           </div>
         </div>
@@ -1002,8 +1000,6 @@
   </footer>
 
   <script>
-    // Jika poster lokal (misal "posters/nussa.jpg") belum di-upload,
-    // kartu yang memiliki ID 'youtube' otomatis menampilkan thumbnail HD dari YouTube!
     const PROJECTS = [
       {
         title: "Kapal Terbang",
@@ -1028,6 +1024,39 @@
         gradient: "linear-gradient(135deg, #4a1c1c 0%, #111115 100%)"
       },
       {
+        title: "Jumbo",
+        year: "2025",
+        role: "Story Developer",
+        category: "story-developer",
+        featured: false,
+        poster: "posters/jumbo.jpg",
+        youtube: "yMqDgbZmBdk",
+        start: 0,
+        gradient: "linear-gradient(135deg, #5c3a18 0%, #18130e 100%)"
+      },
+      {
+        title: "Pacarku Jinny (WeTV)",
+        year: "2024",
+        role: "Scriptwriter",
+        category: "scriptwriter",
+        featured: false,
+        poster: "posters/pacarku-jinny.jpg",
+        youtube: "wPOke9NRUDI",
+        start: 0,
+        gradient: "linear-gradient(135deg, #4c1d4b 0%, #140f17 100%)"
+      },
+      {
+        title: "Domikado",
+        year: "2023",
+        role: "Story Developer",
+        category: "story-developer",
+        featured: false,
+        poster: "posters/domikado.jpg",
+        youtube: "rJpEBU7no-Y",
+        start: 0,
+        gradient: "linear-gradient(135deg, #1d4d4f 0%, #0f1718 100%)"
+      },
+      {
         title: "Ben & Jody",
         year: "2022",
         role: "Scriptwriter",
@@ -1037,6 +1066,39 @@
         youtube: "RHTrW0LN3E4",
         start: 7,
         gradient: "linear-gradient(135deg, #4f3219 0%, #141210 100%)"
+      },
+      {
+        title: "Mencuri Raden Saleh",
+        year: "2022",
+        role: "Story Developer",
+        category: "story-developer",
+        featured: false,
+        poster: "posters/mencuri-raden-saleh.jpg",
+        youtube: "DN3sRz_veBU",
+        start: 0,
+        gradient: "linear-gradient(135deg, #4b3b19 0%, #13120e 100%)"
+      },
+      {
+        title: "Jagat Arwah",
+        year: "2022",
+        role: "Story Developer",
+        category: "story-developer",
+        featured: false,
+        poster: "posters/jagat-arwah.jpg",
+        youtube: "CbEfsn3LTyE",
+        start: 0,
+        gradient: "linear-gradient(135deg, #3d1622 0%, #110d10 100%)"
+      },
+      {
+        title: "Keluarga Cemara The Series",
+        year: "2022",
+        role: "Scriptwriter",
+        category: "scriptwriter",
+        featured: false,
+        poster: "posters/keluarga-cemara.jpg",
+        youtube: "LSaOUERyvU8",
+        start: 0,
+        gradient: "linear-gradient(135deg, #244729 0%, #101611 100%)"
       },
       {
         title: "Nussa",
@@ -1050,6 +1112,17 @@
         gradient: "linear-gradient(135deg, #1b3b5a 0%, #0f1520 100%)"
       },
       {
+        title: "Rumah Biru The Series",
+        year: "2021",
+        role: "Scriptwriter",
+        category: "scriptwriter",
+        featured: false,
+        poster: "posters/rumah-biru.jpg",
+        youtube: "RZvt6ez21ac",
+        start: 0,
+        gradient: "linear-gradient(135deg, #1d3557 0%, #0f131a 100%)"
+      },
+      {
         title: "Nanti Kita Cerita Tentang Hari Ini (NKCTHI)",
         year: "2020",
         role: "Story Developer",
@@ -1061,90 +1134,13 @@
         gradient: "linear-gradient(135deg, #3c342e 0%, #141312 100%)"
       },
       {
-        title: "Jumbo",
-        year: "2025",
-        role: "Story Developer",
-        category: "story-developer",
-        featured: false,
-        poster: "posters/jumbo.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #5c3a18 0%, #18130e 100%)"
-      },
-      {
-        title: "Pacarku Jinny (WeTV)",
-        year: "2024",
-        role: "Scriptwriter",
-        category: "scriptwriter",
-        featured: false,
-        poster: "posters/pacarku-jinny.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #4c1d4b 0%, #140f17 100%)"
-      },
-      {
-        title: "Domikado",
-        year: "2023",
-        role: "Story Developer",
-        category: "story-developer",
-        featured: false,
-        poster: "posters/domikado.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #1d4d4f 0%, #0f1718 100%)"
-      },
-      {
-        title: "Mencuri Raden Saleh",
-        year: "2022",
-        role: "Story Developer",
-        category: "story-developer",
-        featured: false,
-        poster: "posters/mencuri-raden-saleh.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #4b3b19 0%, #13120e 100%)"
-      },
-      {
-        title: "Jagat Arwah",
-        year: "2022",
-        role: "Story Developer",
-        category: "story-developer",
-        featured: false,
-        poster: "posters/jagat-arwah.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #3d1622 0%, #110d10 100%)"
-      },
-      {
-        title: "Keluarga Cemara The Series",
-        year: "2022",
-        role: "Scriptwriter",
-        category: "scriptwriter",
-        featured: false,
-        poster: "posters/keluarga-cemara.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #244729 0%, #101611 100%)"
-      },
-      {
-        title: "Rumah Biru The Series",
-        year: "2021",
-        role: "Scriptwriter",
-        category: "scriptwriter",
-        featured: false,
-        poster: "posters/rumah-biru.jpg",
-        youtube: "",
-        start: 0,
-        gradient: "linear-gradient(135deg, #1d3557 0%, #0f131a 100%)"
-      },
-      {
         title: "Eggnoid",
         year: "2019",
         role: "Story Developer",
         category: "story-developer",
         featured: false,
         poster: "posters/eggnoid.jpg",
-        youtube: "",
+        youtube: "Y7maBc4tx6g",
         start: 0,
         gradient: "linear-gradient(135deg, #594a18 0%, #17150e 100%)"
       },
@@ -1155,7 +1151,7 @@
         category: "story-developer",
         featured: false,
         poster: "posters/love-for-sale-2.jpg",
-        youtube: "",
+        youtube: "3YeEGS5Ynj8",
         start: 0,
         gradient: "linear-gradient(135deg, #4a1e3a 0%, #150e14 100%)"
       },
@@ -1166,7 +1162,7 @@
         category: "scriptwriter",
         featured: false,
         poster: "posters/namanya-juga-mertua.jpg",
-        youtube: "",
+        youtube: "JHeQobMFlyw",
         start: 0,
         gradient: "linear-gradient(135deg, #4a2c18 0%, #16110e 100%)"
       }
